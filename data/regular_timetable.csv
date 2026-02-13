@@ -1,0 +1,4 @@
+day,time,class,subject,students,type,preferred_room
+Friday,10:00-11:00,SYBSC,OE,55,lecture,201
+Friday,10:00-11:00,TYBSC,ML,50,lecture,102
+Friday,10:00-11:00,FYBSC,DBMS,45,lecture,103

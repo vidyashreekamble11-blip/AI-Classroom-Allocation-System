@@ -1,0 +1,6 @@
+room_id,capacity,type
+101,60,lecture
+102,60,lecture
+103,60,lecture
+104,60,lecture
+201,80,exam_hall
